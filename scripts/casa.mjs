@@ -106,7 +106,7 @@ function casaHome() {
               <span class="casa-door__tag">A laje à noite · ficção científica</span>
               <span class="casa-door__title">SINAL/RUÍDO e as Crônicas Cosmológicas</span>
               <span class="casa-door__text">Um sinal real captado em 1977. Uma pergunta que nunca foi embora.</span>
-              <span class="casa-door__status">3 livros à venda →</span>
+              <span class="casa-door__status">2 livros à venda →</span>
             </span>
           </a>
           <a class="casa-door casa-door--valandor" href="/casa/valandor/">
@@ -187,9 +187,12 @@ const CRONICAS_TAGLINES = {
 };
 
 // Livros que o autor confirmou à venda (dez/2026). Link só aparece se existir em books.json.
-const ON_SALE = ["sinal-ruido", "os-deuses-nao-tem-filhos", "a-ultima-testemunha"];
+const ON_SALE = ["sinal-ruido", "os-deuses-nao-tem-filhos"];
+// Próximo lançamento: aparece na vitrine com selo "Em breve", sem botão de compra.
+const COMING = ["a-ultima-testemunha"];
 
 function buyButtons(b) {
+  if (COMING.includes(b.slug)) return `<p class="casa-soon">Em breve.</p>`;
   const links = [];
   if (b.purchaseUrl) links.push([b.purchaseUrl, b.slug === "sinal-ruido" ? "Kindle · Amazon BR" : "Amazon BR"]);
   if (b.purchaseUrlUiclap) links.push([b.purchaseUrlUiclap, "Impresso · UICLAP"]);
@@ -201,14 +204,14 @@ function buyButtons(b) {
 }
 
 function casaSinal() {
-  const sale = ON_SALE.map((s) => bySlug[s]).filter(Boolean);
+  const sale = [...ON_SALE, ...COMING].map((s) => bySlug[s]).filter(Boolean);
   const saleCards = sale
     .map(
       (b) => `
           <article class="casa-book">
             ${cover(b.cover, `Capa de ${b.title}`, b.slug === "sinal-ruido" ? 1050 : 900, b.slug === "sinal-ruido" ? 1512 : 1436)}
             <div class="casa-book__body">
-              <p class="casa-book__tag">${b.slug === "sinal-ruido" ? "Obra de origem" : `Crônicas Cosmológicas · ${b.numeral}`}</p>
+              <p class="casa-book__tag">${b.slug === "sinal-ruido" ? "Obra de origem" : `Crônicas Cosmológicas · ${b.numeral}`}${COMING.includes(b.slug) ? " · em breve" : ""}</p>
               <h3 class="casa-book__title">${esc(b.title)}</h3>
               <p>${esc(b.slug === "sinal-ruido" ? "E se o sinal mais importante já tivesse chegado?" : CRONICAS_TAGLINES[b.slug] || b.description)}</p>
               ${buyButtons(b)}
@@ -235,7 +238,7 @@ function casaSinal() {
     <section class="casa-section" aria-labelledby="venda-t">
       <div class="casa-wrap">
         <p class="casa-kicker">Já à venda</p>
-        <h2 id="venda-t" class="casa-h2">Três portas para o mesmo céu.</h2>
+        <h2 id="venda-t" class="casa-h2">Duas portas abertas. Uma quase.</h2>
         <div class="casa-books">${saleCards}
         </div>
       </div>
@@ -267,7 +270,7 @@ function casaSinal() {
   return shell({
     room: "sinal",
     title: "SINAL/RUÍDO e as Crônicas Cosmológicas · Alex Jr. Kich",
-    description: "SINAL/RUÍDO, Os Deuses Não Têm Filhos e A Última Testemunha já estão à venda. Por onde começar as Crônicas Cosmológicas.",
+    description: "SINAL/RUÍDO e Os Deuses Não Têm Filhos já estão à venda. A Última Testemunha vem aí. Por onde começar as Crônicas Cosmológicas.",
     body,
   });
 }
