@@ -1,4 +1,5 @@
 import { christchurchBody } from './christchurch.mjs';
+import { casaPages } from './casa.mjs';
 import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
@@ -2228,11 +2229,11 @@ function autorPage() {
           <p>Vira história quando uma menina descobre que esse rio guarda alguma coisa sobre a própria família.</p>
         </div>
         <div class="autor-vol-grid">
-          <article class="autor-vol autor-vol--main"><span class="mono">Livro I</span><h3>O Que o Rio Esqueceu</h3><p>Na família de Kayla, todos confundem proteção com silêncio.</p><p>O que ninguém contou a ela ficou guardado em algum lugar.</p><p>E o rio Orasûn lembra.</p><p>Ao lado de Aelora, Kayla segue o curso do rio até onde histórias familiares sobrevivem justamente porque ninguém pensou em procurá-las ali.</p><p>Só que memória não é a mesma coisa que verdade inteira.</p><p>E o Dom não decide por ela o que fazer com aquilo que encontrar.</p></article>
+          <article class="autor-vol autor-vol--main"><span class="mono">Livro I</span><h3>O Que o Rio Esqueceu</h3><p>Na família de Kayla, todos confundem proteção com silêncio.</p><p>O que ninguém contou a ela ficou guardado em algum lugar.</p><p>E o rio Orasûn lembra.</p><p>Kayla segue o curso do rio até onde histórias familiares sobrevivem justamente porque ninguém pensou em procurá-las ali.</p><p>Só que memória não é a mesma coisa que verdade inteira.</p><p>E o Dom não decide por ela o que fazer com aquilo que encontrar.</p></article>
           <article class="autor-vol"><span class="mono">Livro II</span><h3>O Que a Água Carrega</h3><p>A água não apenas guarda.</p><p>Ela leva.</p><p>Memórias, escolhas e consequências seguem o curso até lugares que ninguém previa.</p></article>
           <article class="autor-vol"><span class="mono">Livro III</span><h3>O Que o Nome Preserva</h3><p>Se memórias podem falhar e histórias podem ser reescritas, o que ainda mantém alguém sendo quem é?</p><p>Talvez o nome.</p></article>
         </div>
-        <p class="autor-note">Livro I disponível em inglês como <em>What the River Forgot</em>.</p>
+        <p class="autor-note">Em breve.</p>
       </div>
     </section>
 
@@ -2320,7 +2321,7 @@ function autorPage() {
         <span class="kicker">Livros</span>
         <ul class="autor-status">
           <li><strong>SINAL/RUÍDO:</strong> publicado. <a href="/livros/sinal-ruido/">Ver o livro</a></li>
-          <li><strong>VALANDOR · O Que o Rio Esqueceu:</strong> edição em inglês disponível como <em>What the River Forgot</em>. Nova edição em português em desenvolvimento.</li>
+          <li><strong>VALANDOR · O Que o Rio Esqueceu:</strong> em breve.</li>
           <li><strong>Duas Irmãs e Oito Patas · O Mapa Debaixo da Cama:</strong> publicado. <a href="${AMAZON_DUAS_IRMAS}" target="_blank" rel="noopener">Comprar na Amazon</a></li>
           <li><strong>Crônicas Cosmológicas:</strong> coleção em desenvolvimento. O Livro I, <a href="/livros/os-deuses-nao-tem-filhos/">Os Deuses Não Têm Filhos</a>, já está à venda.</li>
         </ul>
@@ -2469,11 +2470,11 @@ function enAuthorPage() {
           <p>It becomes a story when a girl discovers that river is holding something about her own family.</p>
         </div>
         <div class="autor-vol-grid">
-          <article class="autor-vol autor-vol--main"><span class="mono">Book I</span><h3>What the River Forgot</h3><p>In Kayla's family, everyone confuses protection with silence.</p><p>What no one told her stayed buried somewhere.</p><p>And the Orasûn river remembers.</p><p>Alongside Aelora, Kayla follows the river's course to where family stories survive precisely because no one thought to look for them there.</p><p>Except memory isn't the same thing as the whole truth.</p><p>And the Gift doesn't decide for her what to do with what she finds.</p></article>
+          <article class="autor-vol autor-vol--main"><span class="mono">Book I</span><h3>What the River Forgot</h3><p>In Kayla's family, everyone confuses protection with silence.</p><p>What no one told her stayed buried somewhere.</p><p>And the Orasûn river remembers.</p><p>Kayla follows the river's course to where family stories survive precisely because no one thought to look for them there.</p><p>Except memory isn't the same thing as the whole truth.</p><p>And the Gift doesn't decide for her what to do with what she finds.</p></article>
           <article class="autor-vol"><span class="mono">Book II</span><h3>What the Water Carries</h3><p>Water doesn't just hold.</p><p>It carries.</p><p>Memories, choices and consequences follow its course to places no one expected.</p></article>
           <article class="autor-vol"><span class="mono">Book III</span><h3>What the Name Preserves</h3><p>If memories can fail and stories can be rewritten, what still keeps someone who they are?</p><p>Maybe the name.</p></article>
         </div>
-        <p class="autor-note">Book I is available in English as <em>What the River Forgot</em>.</p>
+        <p class="autor-note">Coming soon.</p>
       </div>
     </section>
 
@@ -2560,7 +2561,7 @@ function enAuthorPage() {
         <span class="kicker">Books</span>
         <ul class="autor-status">
           <li><strong>SIGNAL/NOISE:</strong> published. <a href="/en/signal-noise/">See the book</a></li>
-          <li><strong>VALANDOR · What the River Forgot:</strong> Book I available in English. New Portuguese edition in progress.</li>
+          <li><strong>VALANDOR · What the River Forgot:</strong> coming soon.</li>
           <li><strong>Two Sisters and Eight Paws · The Map Under the Bed:</strong> published in Portuguese; English edition planned.</li>
           <li><strong>Cosmological Chronicles:</strong> collection in progress. Book I, <a href="/en/chronicles/os-deuses-nao-tem-filhos/">The Gods Have No Children</a>, is already available.</li>
         </ul>
@@ -2645,13 +2646,13 @@ function enImprensaPage() {
         <h3 style="margin-top:14px">Short bio</h3>
         <p style="margin-top:6px">Alex Jr. Kich is a writer and artist based in Rio Grande do Sul, Brazil. He draws, composes and writes science fiction, fantasy and children's literature. He is the author of SIGNAL/NOISE, of the VALANDOR universe, and of Two Sisters and Eight Paws, a series written for his daughters.</p>
         <h3 style="margin-top:14px">Long bio</h3>
-        <p style="margin-top:6px">Alex Jr. Kich is a writer, artist and worldbuilder. He is the author of SIGNAL/NOISE, a novel that starts from the 1977 Wow! signal and is the origin work of the Cosmological Chronicles, a collection of ten novels linked by the mystery of the Archive. He created VALANDOR, a fantasy trilogy whose first volume, What the River Forgot, already has an English edition. In children's literature, he writes Two Sisters and Eight Paws, starring his daughters and the family's dogs, whose Book 1, The Map Under the Bed, is already for sale on Amazon. He also draws and composes music. His working rule fits in one sentence: the concept can be enormous, but the conflict has to stay human.</p>
+        <p style="margin-top:6px">Alex Jr. Kich is a writer, artist and worldbuilder. He is the author of SIGNAL/NOISE, a novel that starts from the 1977 Wow! signal and is the origin work of the Cosmological Chronicles, a collection of ten novels linked by the mystery of the Archive. He created VALANDOR, a fantasy trilogy whose first volume is What the River Forgot. In children's literature, he writes Two Sisters and Eight Paws, starring his daughters and the family's dogs, whose Book 1, The Map Under the Bed, is already for sale on Amazon. He also draws and composes music. His working rule fits in one sentence: the concept can be enormous, but the conflict has to stay human.</p>
         <h3 style="margin-top:14px">Publications</h3>
         <ul style="margin-top:6px;padding-left:18px">
           <li><a href="/en/signal-noise/">SIGNAL/NOISE</a>: published.</li>
           <li><a href="/en/chronicles/os-deuses-nao-tem-filhos/">Cosmological Chronicles I · The Gods Have No Children</a>: for sale on Amazon.</li>
           <li>Two Sisters and Eight Paws, Book 1 · The Map Under the Bed: <a href="https://www.amazon.com.br/dp/B0HGMMSBSX" target="_blank" rel="noopener">for sale on Amazon</a> (Portuguese edition; English edition planned).</li>
-          <li>VALANDOR I · What the River Forgot: English edition on Amazon; new Portuguese edition coming soon.</li>
+          <li>VALANDOR I · What the River Forgot: coming soon.</li>
         </ul>
       </div>
 
@@ -2698,7 +2699,7 @@ function buildSearchIndex() {
 function buildSeoFiles() {
   // Rotas de campanha são redirects. A amostra literária permanece fora do sitemap
   // enquanto o texto final não tiver sido inserido e homologado.
-  const canonicalRoutes = routes.filter((r) => !r.startsWith("/r/") && !r.startsWith("/cortesia/") && r !== "/livro/amostra/" && r !== "/buy/" && r !== "/livros/");
+  const canonicalRoutes = routes.filter((r) => !r.startsWith("/r/") && !r.startsWith("/cortesia/") && r !== "/livro/amostra/" && r !== "/buy/" && r !== "/livros/" && !r.startsWith("/casa/"));
   const urlset = canonicalRoutes
     .map((r) => `  <url><loc>${SITE_URL}${r}</loc></url>`)
     .join("\n");
@@ -2766,6 +2767,8 @@ for (const lang of ['en','pt']) {
  const en=lang==='en',path=en?'/en/christchurch/':'/christchurch/';
  write(path,page({title:en?'SIGNAL/NOISE — Christchurch':'SINAL/RUÍDO — Christchurch',description:en?'Discover a Brazilian novel reaching Christchurch. Read three free chapters and find the English Kindle and paperback editions on Amazon Australia.':'Conheça o sinal de Christchurch, leia três capítulos grátis e encontre a edição em inglês na Amazon Austrália.',path,bodyHtml:christchurchBody(lang),lang:en?'en-NZ':'pt-BR',ogLocale:en?'en_NZ':'pt_BR',minimal:en,langSwitch:en?'/christchurch/':'/en/christchurch/',alternates:ptEnAlternates('/christchurch/','/en/christchurch/'),ogImage:en?'/livro/capa-en.jpg':'/livro/capa.jpg',extraHead:'<link rel="stylesheet" href="/src/css/christchurch.css">'}));
 }
+// A Casa do Criador de Mundos (/casa/): noindex e fora do sitemap até o domínio próprio
+for (const [path, html] of casaPages()) write(path, html);
 writePublicSignals();
 buyPage();
 notFoundPage();
